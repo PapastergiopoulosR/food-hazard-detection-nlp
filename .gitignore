@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.idea/
+.vscode/
+
+train.csv
+valid.csv
+test.csv
+submission_*.csv
+baseline*.csv
